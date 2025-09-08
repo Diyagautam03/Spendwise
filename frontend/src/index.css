@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+
+
+@layer base {
+  /* * {
+    font-family: var(--font-display);
+  } */
+
+  body {
+    background-color: var(--color-primary-dark);
+    overflow-x: hidden;
+    color: var(--color-secondary)
+  }
+}
+
+@theme {
+  --default-font-family: 'Poppins';
+  --breakpoint-3xl: 1920px;
+  --color-primary: #2a2a2a;
+  --color-primary-dark: #222222;
+  --color-secondary: #fff;
+}
+
+
+
+.input-box {
+  @apply w-full flex justify-between gap-3 text-sm text-white bg-transparent rounded px-4 py-3 mb-6 mt-1 border border-secondary/20 outline-none focus-within:border-secondary/50 focus-within:shadow-lg focus-within:border-2;
+}
+
+.btn-primary {
+  @apply w-full text-sm font-medium text-gray-800 bg-gradient-to-r from-emerald-200 via-indigo-300 to-pink-200 shadow-lg shadow-purple-600/5 p-[10px] rounded-md my-1 mt-4 hover:bg-purple-600/5 hover:text-primary-dark cursor-pointer;
+}
+
+.card {
+  @apply bg-primary rounded-lg shadow-md p-6;
+}
+
+.card-btn {
+  @apply flex items-center gap-3 text-sm font-medium hover:text-emerald-200 bg-secondary/10 rounded-md px-4 py-2 outline-none cursor-pointer -translate-y-1;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-emerald-200 via-indigo-300 to-pink-200 text-transparent bg-clip-text font-semibold;
+}
